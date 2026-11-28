@@ -407,6 +407,7 @@ in tech media and blog posts and podcasts from companies
    
 ---
 ### Hallucinations
+- DRIFT: Detecting Representational Inconsistencies for Factual Truthfulness, Jan 2026, [arxiv](https://arxiv.org/abs/2601.14210)
 - MIRAGE-Bench: LLM Agent is Hallucinating and Where to Find Them, Jul 2025, [arxiv](https://arxiv.org/abs/2507.21017)
 - The MASK Benchmark: Disentangling Honesty From Accuracy in AI Systems, The Center for Safe AI, Scale AI, [arxiv](https://arxiv.org/abs/2503.03750)  [MASK Benchmark](https://www.mask-benchmark.ai/)
 - The FACTS Grounding Leaderboard: Benchmarking LLMs' Ability to Ground Responses to Long-Form Input, DeepMind, Jan 2025, [arxiv](https://arxiv.org/abs/2501.03200) [Leaderboard](https://www.kaggle.com/facts-leaderboard)
@@ -533,6 +534,7 @@ QA is used in many vertical domains, see Vertical section below
   
 ---
 ### Multi-Modal
+- Cross-Task Dissociation in Frontier Vision-Language Model Theory of Mind, EMNLP 2026 Findings, Jul 2026, [arxiv](https://arxiv.org/abs/2608.00261)
 - Roboflow100-VL: A Multi-Domain Object Detection Benchmark for Vision-Language Models, RoboFlow, CMU, [NeurIPS 2025](https://openreview.net/pdf?id=H3cqr50G7Q)
 - MM-OPERA: Benchmarking Open-ended Association Reasoning for Large Vision-Language Models, Oct 2025, [arxiv](https://arxiv.org/abs/2510.26937)
 - How Well Does GPT-4o Understand Vision? Evaluating Multimodal Foundation Models on Standard Computer Vision Tasks, Jul 2025, [HF](https://huggingface.co/papers/2507.01955)
@@ -935,6 +937,7 @@ AGI (Artificial General Intelligence) evaluation refers to the process of assess
 - The Hidden Footprint: Making Storage a First-Class Metric for LLM Agent Evaluation, Jul 2026, [arxiv](https://arxiv.org/abs/2607.11149)
 - HAS-Bench: Evaluating LLM-Based Human-Agent Systems under Configurable Human Participation, Jul 2026, [arxiv](https://arxiv.org/abs/2607.04329)
 - SWE-Milestone: Evaluating AI Agents on Continuous Software Evolution, Jul 2026, [arxiv](https://arxiv.org/abs/2603.13428)
+- PerspectiveGap: A Benchmark for Multi-Agent Orchestration Prompting, Jun 2026, [arxiv](https://arxiv.org/abs/2606.08878) [leaderboard](https://huggingface.co/spaces/sun1245/PerspectiveGap-Leaderboard)
 - Act As a Real Researcher: A Suite of Benchmarks Evaluating Frontier LLMs and Agentic Harnesses in Research Lifecycle, Jun 2026, [arxiv](https://arxiv.org/abs/2606.07462)
 - What Twelve LLM Agent Benchmark Papers Disclose About Themselves: A Pilot Audit and an Open Scoring Schema, May 2026, [arxiv](https://arxiv.org/abs/2605.21404)
 - General Agent Evaluation, Feb 2026, [arxiv](https://arxiv.org/abs/2602.22953)
@@ -1117,6 +1120,7 @@ And Dialog systems [search](https://github.com/alopatenko/LLMEvaluation/wiki/Gen
 
 ---
 ### Science
+- SciΠvot: Benchmarking Principal-Investigator Judgment at Pivotal Moments of Scientific AutoResearch Agents, Oct 2026, [arxiv](https://arxiv.org/abs/2610.21082) [dataset at HuggingFace](https://huggingface.co/datasets/sun1245/SciPIvot)
 - Sci-MMR: Benchmarking Multi-Step Evidence-Grounded Scientific Reasoning in Multimodal Agents, [arxiv](https://arxiv.org/abs/2609.11243)
 - OpenDiscoveryTrace: Process Traces for Evaluating AI Scientist Workflows, Sep 2026, [arxiv](https://arxiv.org/abs/2609.09203)
 - Unveiling the power of language models in chemical research question answering, Jan 2025, [Nature, communication chemistry](https://www.nature.com/articles/s42004-024-01394-x)
