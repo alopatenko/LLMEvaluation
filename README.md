@@ -1157,6 +1157,7 @@ And Dialog systems [search](https://github.com/alopatenko/LLMEvaluation/wiki/Gen
 ## Other Collections 
 - [LLM/VLM Benchmarks by Aman Chadha](https://aman.ai/primers/ai/benchmarks/)
 - [Awesome LLMs Evaluation Papers](https://github.com/tjunlp-lab/Awesome-LLMs-Evaluation-Papers), a list of papers mentioned in the [Evaluating Large Language Models: A Comprehensive Survey](https://arxiv.org/pdf/2310.19736), Nov 2023
+- [Models and benchmarks: who made the human data](https://expertdataforai.com/models-and-benchmarks/), what the documents of model releases and benchmarks state about the people who wrote, rated or checked their data
 
 ---  
 
