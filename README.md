@@ -1139,6 +1139,7 @@ And Dialog systems [search](https://github.com/alopatenko/LLMEvaluation/wiki/Gen
 - FrontierMath at EpochAI, [FrontierAI page](https://epoch.ai/frontiermath), FrontierMath: A Benchmark for Evaluating Advanced Mathematical Reasoning in AI, Nov 2024,  [arxiv](https://arxiv.org/abs/2411.04872)
 -   Cmath: Can your language model pass chinese elementary school math test?, Jun 23, [arxiv](https://arxiv.org/abs/2306.16636)
 -   GSM8K [paperwithcode](https://paperswithcode.com/dataset/gsm8k) [repository github](https://github.com/openai/grade-school-math)
+-   Adversarial Math Word Problem Generation, Feb 2024 (Findings of EMNLP 2024), AST-based numeric perturbations preserving structure and human difficulty, [ACL Anthology](https://aclanthology.org/2024.findings-emnlp.292/), [arxiv](https://arxiv.org/abs/2402.17916), [code](https://github.com/ruoyuxie/adversarial_mwps_generation)
 
 ---
 ### Financial
