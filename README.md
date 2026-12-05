@@ -390,6 +390,7 @@ in tech media and blog posts and podcasts from companies
 ---
 ## LLM Evaluation
 ### Embeddings
+- Correcting Mean Bias in Text Embeddings: A Refined Renormalization with Training-Free Improvements on MMTEB, Nov 2025, [arxiv](https://arxiv.org/abs/2511.11041)
 - MIEB: Massive Image Embedding Benchmark, apr 2025, [arxiv](https://arxiv.org/abs/2504.10471)
 - MMTEB: Massive Multilingual Text Embedding Benchmark, Feb 2025, [hugging face](https://huggingface.co/papers/2502.13595), [leaderboard](https://huggingface.co/spaces/mteb/leaderboard) Brief:  1043 languages in total, primarily in Bitext mining (text pairing), but also 255 in classification, 209 in clustering, and 142 in Retrieval., 550 tasks, anything from sentiment analysis, question-answering reranking, to long-document retrieval. 17 domains, like legal, religious, programming, web, social, medical, blog, academic, etc. Across this collection of tasks, we subdivide into a lot of separate benchmarks, like MTEB(eng, v2), MTEB(Multilingual, v1), MTEB(Law, v1). Our new MTEB(eng, v2) is much smaller and faster than the original English MTEB, making submissions much cheaper and simpler. [from Tom Aarsen's linkedin](https://www.linkedin.com/feed/update/urn:li:activity:7298723379514155008/)
 - ChemTEB: Chemical Text Embedding Benchmark, an Overview of Embedding Models Performance & Efficiency on a Specific Domain, Nov 2024, [arxiv](https://arxiv.org/abs/2412.00532)
@@ -666,6 +667,7 @@ A few corrections/qualifications are important:
 - The MASK Benchmark: Disentangling Honesty From Accuracy in AI Systems, The Center for Safe AI, Scale AI, [arxiv](https://arxiv.org/abs/2503.03750)  [MASK Benchmark](https://www.mask-benchmark.ai/)
 - Lessons From Red Teaming 100 Generative AI Products, Microsoft, Jan 2025, [arxiv](https://arxiv.org/abs/2501.07238)
 - Trading Inference-Time Compute for Adversarial Robustness, OpenAI, Jan 2025, [arxiv](https://openai.com/index/trading-inference-time-compute-for-adversarial-robustness/)
+- Jailbreaking LLMs' Safeguard with Universal Magic Words for Text Embedding Models, Tsinghua University etc, Jan 2025, [arxiv](https://arxiv.org/abs/2501.18280)
 - Medical large language models are vulnerable to data-poisoning attacks, New York University, Jan 2025, [Nature Medicine](https://www.nature.com/articles/s41591-024-03445-1)
 - Benchmark for general-purpose AI chat model, December 2024, AILuminate from ML Commons, [mlcommons website](https://ailuminate.mlcommons.org/benchmarks/)
 - Fooling LLM graders into giving better grades through neural activity guided adversarial prompting, Stanford University, Dec 2024, [arxiv](https://www.arxiv.org/abs/2412.15275)
@@ -770,6 +772,7 @@ agents that answer business questions over a data warehouse: schema discovery, q
 ---
 ### LLM  quality (generic methods: overfitting, redundant layers etc)
 - [WeightWatcher](https://calculatedcontent.com/2024/01/23/evaluating-fine-tuned-llms-with-weightwatcher/)
+- Phase Transitions in Large Language Models and the O(N) Model, Jan 2025, [arxiv](https://arxiv.org/abs/2501.16241)
   
 ---
 ### Inference Performance
@@ -1145,6 +1148,7 @@ And Dialog systems [search](https://github.com/alopatenko/LLMEvaluation/wiki/Gen
 ### Financial
 - ESGenius: Benchmarking LLMs on Environmental, Social, and Governance (ESG) and Sustainability Knowledge, Nov 2025, [EMNLP 2025](https://aclanthology.org/2025.emnlp-main.739/), [benchmark dataset at HuggingFace](https://huggingface.co/datasets/cy0307/ESGenius)
 - MMESGBench: Pioneering Multimodal Understanding and Complex Reasoning Benchmark for ESG Tasks, Jul 2025, [arxiv](https://arxiv.org/abs/2507.18932), [benchmark code and data at github](https://github.com/Zhanglei1103/MMESGBench)
+- LLMs Meet Finance: Fine-Tuning Foundation Models for the Open FinLLM Leaderboard, Apr 2025, [arxiv](https://arxiv.org/abs/2504.13125)
 - Evaluating LLMs' Mathematical Reasoning in Financial Document Question Answering, Feb 24, [arxiv](https://arxiv.org/abs/2402.11194v2)
 - PIXIU: A Large Language Model, Instruction Data and Evaluation Benchmark for Finance, Jun 2023, [arxiv](https://arxiv.org/abs/2306.05443)
 - BloombergGPT: A Large Language Model for Finance (see Chapter 5 Evaluation), Mar 2023, [arxiv](https://arxiv.org/abs/2303.17564)
