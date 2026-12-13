@@ -874,6 +874,7 @@ AGI (Artificial General Intelligence) evaluation refers to the process of assess
 ---
 ### Various unclassified tasks
 (TODO as there are more than three papers per class, make a class a separate chapter in this Compendium)
+- StructEval: Benchmarking LLMs' Capabilities to Generate Structural Outputs, May 2025 (TMLR 2026), evaluates non-renderable (JSON, YAML, CSV) and renderable (HTML, React, SVG) structured output generation and conversion across 18 formats and 44 task types, [arxiv](https://arxiv.org/abs/2505.20139), [code](https://github.com/TIGER-AI-Lab/StructEval)
 - REFINEBENCH: Evaluating Refinement Capability of Language Models with Checklists, KAIST, CMU, NVidia, [NeurIPS 2025](https://openreview.net/pdf?id=Ycred6ETQR)
 - BabyBabelLM: A Multilingual Benchmark of Developmentally Plausible Training Data, Oct 2025, [arxiv](https://arxiv.org/abs/2510.10159)
 - Butter-Bench: Evaluating LLM Controlled Robots for Practical Intelligence, Oct 2025, [arxiv](https://www.arxiv.org/abs/2510.21860)
