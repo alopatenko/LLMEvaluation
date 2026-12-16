@@ -1043,6 +1043,7 @@ And Dialog systems [search](https://github.com/alopatenko/LLMEvaluation/wiki/Gen
 - When the First Choice Stays the Same: A Paired Reranking Study on 90 Synthetic Customer Accounts, Dec 2026, Workgrade Benchmarks by Utlyze, [technical report](https://workgrade.org/datasets/note-reranking/workgrade-note-study.pdf), [data and results](https://workgrade.org/datasets/note-reranking/#study)
 - Q2D-Web: Evaluating First-Stage Retrievers at Scale, Sep 2026, Perplexity, [blog post](https://www.perplexity.ai/hub/blog/q2d-web)
 - WildSEEK: Evaluating Language Models for Information-Seeking, Aug 2026, Stanford, IT University of Copenhagen etc [arxiv](https://arxiv.org/abs/2608.30683)
+- China AI Engines Brand Recommendation Benchmark (Doubao, Qwen, DeepSeek): 90-Query Empirical Study, Jul 2026, MaxGrowth Research, [study](https://maxgrowth.ai/en/research/cn-ai-engines-brand-recommendation-benchmark-2026-07.html), [ChatGPT 24-prompt global benchmark](https://maxgrowth.ai/en/research/chinese-brands-ai-visibility-2026-10.html)
 - As It Was: Aligning LLM Search Evaluation with Historical User Preferences, SIGIR 2026, Jul 2026, [arxiv](https://arxiv.org/abs/2607.01040)
 - BrowseComp-Plus: A Fair and Disentangled Evaluation Benchmark for Deep Search Agents, Jul 2026, [ACL 2026](https://aclanthology.org/2026.acl-long.1023/)
 - Rethinking Reasoning-Intensive Retrieval: Evaluating and Advancing Retrievers in Agentic Search Systems, Jul 2026, [ACL 2026](https://aclanthology.org/2026.acl-long.1705/)
