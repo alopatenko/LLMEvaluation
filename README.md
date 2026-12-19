@@ -179,6 +179,7 @@ My view on LLM Evaluation: [Deck 24](LLMEvaluation.pdf), and [SF Big Analytics a
 - [EvalShift](https://github.com/evalshift/evalshift-cli) Regression testing for model changes: runs the same test cases, or agent runs recorded in production, on the current and a candidate model and reports per-case output and tool-call regressions with paired statistics. Apache-2.0.
 - [ShardEval](https://github.com/aniketatgithub/shardeval) Shards your existing eval tasks into multi-turn conversations and runs FULL vs CONCAT vs SHARDED with the same scorer, reporting the accuracy drop and premature-commit rate, with a CI gate. Tool form of Laban et al., LLMs Get Lost In Multi-Turn Conversation, May 2025 [arxiv](https://arxiv.org/abs/2505.06120)
 - [conformal-gate](https://github.com/aniketatgithub/conformal-gate) Emit/abstain gate for LLM answers and judge verdicts, calibrated by split conformal prediction at a chosen alpha; reports coverage and selective vs marginal error, with a distribution-shift warning. Stdlib-only Python CLI with CI exit codes. MIT.
+- [noveum-trace](https://github.com/Noveum/noveum-trace) Open-source Python tracing SDK for LLM and agent apps, with adapters for LangChain, LangGraph, CrewAI, LiveKit and Pipecat. Traces become datasets that the hosted Noveum platform scores with 112 published scorers, 36 of them for voice and audio, plus voice agent test calls over phone or LiveKit ([guide to AI agent evaluation](https://noveum.ai/en/blog/ai-agent-evaluation)). SDK is Apache-2.0; the platform has a free plan.
 
 ﻿---
 ### LLM Evaluation articles
