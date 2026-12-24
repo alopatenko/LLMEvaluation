@@ -1041,6 +1041,7 @@ And Dialog systems [search](https://github.com/alopatenko/LLMEvaluation/wiki/Gen
 ---
 ### Search and Recommendation Engines
 - When the First Choice Stays the Same: A Paired Reranking Study on 90 Synthetic Customer Accounts, Dec 2026, Workgrade Benchmarks by Utlyze, [technical report](https://workgrade.org/datasets/note-reranking/workgrade-note-study.pdf), [data and results](https://workgrade.org/datasets/note-reranking/#study)
+- Does ChatGPT or Claude give the price? Seven places in a page's HTML, Dec 2026, AI SEO Lab Notes, [data note](https://doi.org/10.5281/zenodo.25397453), [data](https://huggingface.co/datasets/aiseolabnotes/price-in-html-chatgpt-claude)
 - Q2D-Web: Evaluating First-Stage Retrievers at Scale, Sep 2026, Perplexity, [blog post](https://www.perplexity.ai/hub/blog/q2d-web)
 - WildSEEK: Evaluating Language Models for Information-Seeking, Aug 2026, Stanford, IT University of Copenhagen etc [arxiv](https://arxiv.org/abs/2608.30683)
 - As It Was: Aligning LLM Search Evaluation with Historical User Preferences, SIGIR 2026, Jul 2026, [arxiv](https://arxiv.org/abs/2607.01040)
