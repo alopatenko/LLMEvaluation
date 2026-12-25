@@ -114,7 +114,7 @@ My view on LLM Evaluation: [Deck 24](LLMEvaluation.pdf), and [SF Big Analytics a
 -  [MathArena](https://matharena.ai/)  Evaluating LLMs on Uncontaminated Math Competitions [Evaluation code](https://github.com/eth-sri/matharena)  
 - ViDoRe Benchmark V2: Raising the Bar for Visual Retrieval, The Visual Document Retrieval Benchmark,  Mar 2025, [HuggingSpace](https://huggingface.co/blog/manu/vidore-v2) See leaderboard in the document
 - The FACTS Grounding Leaderboard: Benchmarking LLMs' Ability to Ground Responses to Long-Form Input, DeepMind, Jan 2025, [arxiv](https://arxiv.org/abs/2501.03200) [Leaderboard](https://www.kaggle.com/facts-leaderboard)
-- [LMSys Arena]( https://chat.lmsys.org/?leaderboard) ([explanation:]( https://lmsys.org/blog/2023-05-03-arena/))
+- [LMSys Arena (LMArena)](https://lmarena.ai/) ([explanation:](https://lmsys.org/blog/2023-05-03-arena/))
 - [StudyArena](https://studyarena.com) ranks AI models for student work using votes on blind comparisons of answers to the same question, with filters for subject and education level.
 - Aider Polyglot, code edit benchmark, [Aider Polyglot](https://aider.chat/docs/leaderboards/)
 - Salesforce's Contextual Bench leaderboard [hugging face](https://huggingface.co/spaces/Salesforce/ContextualBench-Leaderboard)  an overview of how different LLMs perform across a variety of contextual tasks,
@@ -128,6 +128,7 @@ My view on LLM Evaluation: [Deck 24](LLMEvaluation.pdf), and [SF Big Analytics a
 - [SWE Bench ](https://www.swebench.com/)
 - [The Aggregate](https://theaggregate.ai/), an aggregate LLM leaderboard that fits a robust IRT model across public benchmark leaderboards, rates every model on one Elo scale with a standard error, and links each score to its source leaderboard, [methodology](https://theaggregate.ai/how-it-works)
 - [Models Rank](https://modelsrank.org/en/), compiles public third-party model evaluations into one table comparing intelligence, cost and speed, with sourced per-model pages, updated weekly. Default ranking uses Artificial Analysis; Arena human-preference scores are listed separately and not merged into the composite, [source code](https://github.com/Samuel-Shek/modelsrank)
+- [ModelSpeeds](https://modelspeeds.com/), live LLM API pricing, streaming TTFT latency, and output token throughput index across 80 hosted models, with cost calculators and open JSON/CSV snapshots (`https://modelspeeds.com/data/models.json`). Pricing is synced daily from OpenRouter; speed and latency are single-region CLIProxy streaming measurements.
 - [Benchouse](https://benchouse.ai/benchmark), independent leaderboard of analytics agent products (Snowflake Cortex, Databricks Genie, Hex, nao, Lightdash, Supersimple) answering the same 300 questions over a warehouse with withheld ground truth, scored on accuracy, completeness and restraint
 - [Personal Agent Bench](https://personalagentbench.com/), independent benchmark of consumer personal AI agent products (Meta Muse, Instinct, Pine, Town and others): runtime teardowns plus a repeatable task exam, completion rates reported with 95% intervals and sample sizes, no combined score or ranking, [dataset](https://huggingface.co/datasets/personalagentbench/personal-agent-bench)
 - [AlpacaEval leaderboard](https://tatsu-lab.github.io/alpaca_eval/) Length-Controlled AlpacaEval: A Simple Way to Debias Automatic Evaluators, Apr 2024, [arxiv](https://arxiv.org/abs/2404.04475)  [code](https://github.com/tatsu-lab/alpaca_eval)
@@ -164,7 +165,7 @@ My view on LLM Evaluation: [Deck 24](LLMEvaluation.pdf), and [SF Big Analytics a
 - [MosaicML Composer ](https://github.com/mosaicml/composer)
 - [Microsoft Prompty](https://github.com/microsoft/prompty) 
 - [NVidia Garac evaluation of LLMs vulnerabilities](https://github.com/NVIDIA/garak) Generative AI Red-teaming & Assessment Kit
-- [Toolkit from Mozilla AI for LLM as judge evaluation](https://blog.mozilla.ai/local-llm-as-judge-evaluation-with-lm-buddy-prometheus-and-llamafile/) tool: [lm-buddy eval tool](https://github.com/mozilla-ai/lm-buddy?ref=blog.mozilla.ai) model: [Prometheus](https://kaistai.github.io/prometheus/)
+- [Toolkit from Mozilla AI for LLM as judge evaluation](https://blog.mozilla.ai/local-llm-as-judge-evaluation-with-lm-buddy-prometheus-and-llamafile/) tool: [lm-buddy eval tool](https://github.com/mozilla-ai/lm-buddy?ref=blog.mozilla.ai) model: [Prometheus](https://github.com/prometheus-eval/prometheus-eval)
 - [ZeroEval from AllenAI](https://github.com/WildEval/ZeroEval)  unified framework for evaluating (large) language models on various reasoning tasks  [LeaderBoard](https://huggingface.co/spaces/allenai/ZeroEval)
 - [TruLens ](https://github.com/truera/trulens/)
 - [Promptfoo](https://www.promptfoo.dev/)
