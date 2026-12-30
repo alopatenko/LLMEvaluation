@@ -339,6 +339,7 @@ in tech media and blog posts and podcasts from companies
 - Developing a Framework for Auditing Large Language Models Using Human-in-the-Loop, Univ of Washington, Stanford, Amazon AI etc, Feb 2024, [arxiv](https://arxiv.org/abs/2402.09346)
 - Which Prompts Make The Difference? Data Prioritization For Efficient Human LLM Evaluation, Cohere, Nov 2023, [arxiv](https://arxiv.org/abs/2310.14424)
 - Evaluating Question Answering Evaluation, 2019, [ACL](https://aclanthology.org/D19-5817/)
+- Inter-Annotator Agreement Calculator, a free browser tool for checking agreement between human raters: percent agreement, Cohen's kappa, Fleiss' kappa and Krippendorff's alpha, with CSV or TSV loading, [Groundset Data](https://groundsetdata.com/tools/inter-annotator-agreement-calculator)
 
 ---
 ### LLM as Judge
